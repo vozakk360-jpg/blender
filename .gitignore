@@ -1,0 +1,38 @@
+# Автосохранения Blender
+*.blend1
+*.blend2
+*.blend3
+
+# Кэш симуляций
+blendcache_*/
+
+# Временные файлы ОС
+.DS_Store
+.thumbs
+Thumbs.db
+*.tmp
+~$*
+
+# Временные файлы рендера
+/tmp/
+/render_output/
+/renders_temp/
+
+# Файлы IDE
+.vscode/
+.idea/
+
+# Резервные копии
+*.bak
+*.backup
+
+# Очень большие файлы (превышают лимит GitHub)
+scenes/landscape.blend
+landscape.blend1
+
+# Большие медиа файлы (если не хотите их в Git)
+*.png
+*.jpg
+*.jpeg
+*.mkv
+*.mp4
